@@ -1,42 +1,53 @@
-# I Heart Rebirth: Director's Cut (OpenMW 0.50)
+# I Heart Rebirth - Director's Cut (OpenMW 0.50.0)
 
-A lean, vanilla-faithful **OpenMW 0.50.0** Wabbajack modlist uniting **I Heart Vanilla: Director's Cut**, **Morrowind Rebirth**, **Tamriel Rebuilt**, **Project Tamriel**, and my custom **Precision & Momentum** true 3D combat overhaul.
+**I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist combining **I Heart Vanilla: Director's Cut** (Tamriel Rebuilt, Project Cyrodiil, Skyrim: Home of the Nords, and Vanilla+ visual/consistency fixes) with **Morrowind Rebirth**, **Precision & Momentum** combat, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, and **Dynamic Actors** on **OpenMW 0.50.0**.
 
-## Key Features
-- **True 3D Physical Combat:** Includes [Precision & Momentum](https://nexusmods.com) (physical weapon swing arcs, limb/armor weakpoints, momentum strikes, arrow deflection) paired with **OpenMW Impact Effects**, **ReAnimation v3** keyframes, and **Better Bars**.
-- **Morrowind Rebirth + Mainland Expansions:** Pairs *Morrowind Rebirth* on Vvardenfell with *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*, bridged by the pure OpenMW Lua [TR & Morrowind Rebirth Patch Hub](https://nexusmods.com) and a custom delta_plugin merge.
-- **Vanilla-Faithful Visuals & QoL:** Built on Modding-OpenMW's *I Heart Vanilla: Director's Cut* with **MET**, **MOP**, **Project Atlas**, **Glow in the Dahrk**, **Enhanced Water for OpenMW**, **Skies .IV (Vanilla Textures)**, **Vapourmist**, **QuickLoot**, **Quest Log Menu**, **Right Click Menu Exit**, and **Maxar's Dynamic Footsteps**.
+---
 
-## Complete Installation Guide
+## Requirements
 
-### Step 1: Prepare Morrowind & OpenMW 0.50.0
-1. Install a clean English copy of **The Elder Scrolls III: Morrowind GOTY** (Steam or GOG) outside Program Files (e.g., C:\Games\Morrowind).
-2. Launch vanilla Morrowind once to the main menu to generate registry entries, then exit.
-3. Download and extract **OpenMW 0.50.0** (stable release) into its own folder (e.g., C:\Games\OpenMW 0.50.0).
+1. **The Elder Scrolls III: Morrowind (GOTY Edition)**
+   - Steam or GOG English installation (clean, unmodified install).
+   - Launch vanilla Morrowind once through its launcher so Windows registers the installation path.
+2. **OpenMW 0.50.0 (or newer 0.50.x release)**
+   - Download and install **OpenMW 0.50.0**.
+   - Run the OpenMW Wizard once and point it to your clean Morrowind `Data Files` folder.
+3. **Wabbajack**
+   - Latest Wabbajack client release.
 
-### Step 2: Install the Modlist via Wabbajack
-1. Download the latest .wabbajack file from the **Releases** section of this repository.
-2. Open **Wabbajack.exe**, click **Install From Disk**, and select the downloaded .wabbajack file.
-3. Set **Modlist Installation Location** to a clean folder (e.g., C:\Modlists\IHeartRebirth) and **Resource Download Location** to a separate downloads folder.
-4. Click **Start** and wait for Wabbajack to download and assemble all mods (Nexus Premium automates downloads; free accounts click through prompts).
+---
 
-### Step 3: Sync Load Order to OpenMW
-1. Inside your newly installed modlist folder, launch **ModOrganizer.exe**.
-2. Make sure the **I Heart Rebirth** profile is selected at the top-left.
-3. Click the **Tools** (puzzle piece) icon at the top toolbar -> select **Export to OpenMW** -> point it at your openmw.cfg and click **Export**.
+## Installation Instructions
 
-### Step 4: Configure OpenMW Launcher (Important!)
-1. Open **openmw-launcher.exe** from your OpenMW 0.50.0 folder.
-2. Go to **Data Files -> Archive Files** and verify that **Morrowind.bsa**, **Tribunal.bsa**, **Bloodmoon.bsa**, **TR_Data.bsa**, and **PT_Data.bsa** are all checked.
-3. Go to **Graphics / Video** and enable **Water Shader** and **Refraction** (required for *Enhanced Water for OpenMW*), and set your resolution and view distance.
-4. Go to **Advanced -> Interface** and ensure **Use TrueType fonts** is enabled (bitmap fonts disabled).
+### Step 1: Install via Wabbajack
+1. Open **Wabbajack** and either select **I Heart Rebirth - Director's Cut** from the gallery (with **Unofficial Lists** enabled) or click **Install from Disk** and select `I Heart Rebirth.wabbajack`.
+2. Choose an **Installation Location** outside of `Program Files` (for example, `C:\Modlists\I-Heart-Rebirth` or `D:\Modlists\I-Heart-Rebirth`).
+3. Choose a **Download Location** (can be shared with other Wabbajack lists).
+4. Click **Install** and wait for Wabbajack to finish downloading and extracting all archives.
 
-### Step 5: Launch & In-Game Settings
-1. Click **Play** in OpenMW Launcher and start a **New Game**.
-2. Press **F2** in-game and open **Options -> Scripts** to customize **Precision & Momentum** (#61183), **QuickLoot**, **Better Bars**, and **Vapourmist** to your liking.
+### Step 2: Sync Configs & Launch OpenMW
+Once Wabbajack shows **Installation Complete**, open your chosen installation folder and use **either** method below:
 
-## Credits
-- **Modding-OpenMW.com** — *I Heart Vanilla: Director's Cut* baseline
-- **trancemaster_1988** — *Morrowind Rebirth*
-- **Tamriel Rebuilt & Project Tamriel Teams** — *Tamriel Rebuilt*, *Project Cyrodiil*, *Skyrim: Home of the Nords*, *Tamriel_Data*
-- **muahwii** — *Precision & Momentum* (#61183) & *TR & Morrowind Rebirth OpenMW Lua Patch Hub* (#61426)
+* **Option A — One-Click Sync & Launch (Recommended):**
+  1. Double-click **`Install_to_OpenMW.bat`** (or **`Launch_OpenMW.bat`**) inside your installation folder.
+  2. The script automatically detects your install folder, your Morrowind `Data Files` path, and your OpenMW 0.50.0 installation, remaps all `data=` paths in `openmw.cfg`, copies `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and launches OpenMW directly.
+  3. On future sessions, you can launch **`openmw.exe`** directly from your OpenMW folder or desktop shortcut.
+
+* **Option B — Launch from Mod Organizer 2:**
+  1. Open **`ModOrganizer.exe`** inside your installation folder.
+  2. Ensure **OpenMW** is selected in the top-right executable dropdown and click **Run** (this triggers `Launch_OpenMW.bat` to keep your load order synced and launch OpenMW cleanly without USVFS overhead).
+
+---
+
+## Recommended In-Game Settings & Notes
+
+- **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.50.0 boots in a few seconds with no startup hang.
+- **Lua Script Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility bridges.
+- **Do Not Re-Sort Plugins:** The 49-entry load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
+
+---
+
+## Credits & Links
+- **Nexus Mods Page:** I Heart Rebirth - Director's Cut (#61429)
+- **TR & MR Lua Compatibility Hub:** Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub (#61426)
+- Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation and the Morrowind modding community.
