@@ -8,7 +8,7 @@
 
 1. **The Elder Scrolls III: Morrowind (GOTY Edition)**
    - Steam or GOG English installation (clean, unmodified install).
-   - Launch vanilla Morrowind once through its launcher so Windows registers the installation path.
+   - **Important:** Before opening Wabbajack, click **Play** in Steam/GOG to open the Morrowind Launcher, click **Options**, close it, and exit. This generates `Morrowind.ini` and sets the Windows Registry path so Wabbajack does not report a missing `Morrowind.ini` error.
 2. **OpenMW 0.50.0 (or newer 0.50.x release)**
    - Download and install **OpenMW 0.50.0**.
    - Run the OpenMW Wizard once and point it to your clean Morrowind `Data Files` folder.
@@ -28,12 +28,12 @@
 ### Step 2: Sync Configs & Launch OpenMW
 Once Wabbajack shows **Installation Complete**, open your chosen installation folder and use **either** method below:
 
-* **Option A — One-Click Sync & Launch (Recommended):**
+* **Option A - One-Click Sync & Launch (Recommended):**
   1. Double-click **`Install_to_OpenMW.bat`** (or **`Launch_OpenMW.bat`**) inside your installation folder.
   2. The script automatically detects your install folder, your Morrowind `Data Files` path, and your OpenMW 0.50.0 installation, remaps all `data=` paths in `openmw.cfg`, copies `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and launches OpenMW directly.
   3. On future sessions, you can launch **`openmw.exe`** directly from your OpenMW folder or desktop shortcut.
 
-* **Option B — Launch from Mod Organizer 2:**
+* **Option B - Launch from Mod Organizer 2:**
   1. Open **`ModOrganizer.exe`** inside your installation folder.
   2. Ensure **OpenMW** is selected in the top-right executable dropdown and click **Run** (this triggers `Launch_OpenMW.bat` to keep your load order synced and launch OpenMW cleanly without USVFS overhead).
 
@@ -43,7 +43,15 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 
 - **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.50.0 boots in a few seconds with no startup hang.
 - **Lua Script Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility bridges.
-- **Do Not Re-Sort Plugins:** The 49-entry load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
+- **Do Not Re-Sort Plugins:** The load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
+
+---
+
+## Changelog
+
+### v0.1.1
+- Removed obsolete `TR_OldEbonheart_COC_Fix` archive from the modlist manifest to resolve missing Nexus Mods file errors during Wabbajack installation.
+- Clarified pre-installation Steam/GOG launcher requirement to ensure `Morrowind.ini` is generated prior to running Wabbajack.
 
 ---
 
