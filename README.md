@@ -59,3 +59,9 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 - **Nexus Mods Page:** I Heart Rebirth - Director's Cut (#61429)
 - **TR & MR Lua Compatibility Hub:** Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub (#61426)
 - Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation and the Morrowind modding community.
+
+## Support & Custom Modifications
+
+* **Official List Only:** Support is only provided for unmodified installations of **I Heart Rebirth - Director's Cut**.
+* **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
+* **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so Morrowind.ini exists before running Wabbajack or OpenMW.
