@@ -49,7 +49,7 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 
 ## Changelog
 
-### v0.1.1
+### v1.5
 - Removed obsolete `TR_OldEbonheart_COC_Fix` archive from the modlist manifest to resolve missing Nexus Mods file errors during Wabbajack installation.
 - Clarified pre-installation Steam/GOG launcher requirement to ensure `Morrowind.ini` is generated prior to running Wabbajack.
 
