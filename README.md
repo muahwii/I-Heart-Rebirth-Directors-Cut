@@ -1,6 +1,6 @@
-# I Heart Rebirth - Director's Cut (OpenMW 0.50.0)
+# I Heart Rebirth - Director's Cut (OpenMW 0.51.0)
 
-**I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist combining **I Heart Vanilla: Director's Cut** (Tamriel Rebuilt, Project Cyrodiil, Skyrim: Home of the Nords, and Vanilla+ visual/consistency fixes) with **Morrowind Rebirth**, **Precision & Momentum** combat, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, and **Dynamic Actors** on **OpenMW 0.50.0**.
+**I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist combining **I Heart Vanilla: Director's Cut** (Tamriel Rebuilt, Project Cyrodiil, Skyrim: Home of the Nords, and Vanilla+ visual/consistency fixes) with **Morrowind Rebirth**, **Precision & Momentum** combat, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, and **Dynamic Actors** on **OpenMW 0.51.0**.
 
 ---
 
@@ -9,8 +9,8 @@
 1. **The Elder Scrolls III: Morrowind (GOTY Edition)**
    - Steam or GOG English installation (clean, unmodified install).
    - **Important:** Before opening Wabbajack, click **Play** in Steam/GOG to open the Morrowind Launcher, click **Options**, close it, and exit. This generates `Morrowind.ini` and sets the Windows Registry path so Wabbajack does not report a missing `Morrowind.ini` error.
-2. **OpenMW 0.50.0 (or newer 0.50.x release)**
-   - Download and install **OpenMW 0.50.0**.
+2. **OpenMW 0.51.0 (or newer 0.50.x release)**
+   - Download and install **OpenMW 0.51.0**.
    - Run the OpenMW Wizard once and point it to your clean Morrowind `Data Files` folder.
 3. **Wabbajack**
    - Latest Wabbajack client release.
@@ -30,7 +30,7 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 
 * **Option A - One-Click Sync & Launch (Recommended):**
   1. Double-click **`Install_to_OpenMW.bat`** (or **`Launch_OpenMW.bat`**) inside your installation folder.
-  2. The script automatically detects your install folder, your Morrowind `Data Files` path, and your OpenMW 0.50.0 installation, remaps all `data=` paths in `openmw.cfg`, copies `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and launches OpenMW directly.
+  2. The script automatically detects your install folder, your Morrowind `Data Files` path, and your OpenMW 0.51.0 installation, remaps all `data=` paths in `openmw.cfg`, copies `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and launches OpenMW directly.
   3. On future sessions, you can launch **`openmw.exe`** directly from your OpenMW folder or desktop shortcut.
 
 * **Option B - Launch from Mod Organizer 2:**
@@ -41,7 +41,7 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 
 ## Recommended In-Game Settings & Notes
 
-- **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.50.0 boots in a few seconds with no startup hang.
+- **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.51.0 boots in a few seconds with no startup hang.
 - **Lua Script Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility bridges.
 - **Do Not Re-Sort Plugins:** The load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
 
