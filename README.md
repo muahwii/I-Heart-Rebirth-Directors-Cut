@@ -62,9 +62,12 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 ---
 
 ## Credits & Links
-- **Nexus Mods Page:** I Heart Rebirth - Director's Cut (#61429)
-- **TR & MR Lua Compatibility Hub:** Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub (#61426)
-- Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation and the Morrowind modding community.
+- **Modlist Author (muahwii):**
+  - **I Heart Rebirth - Director's Cut** (Nexus Mods #61429)
+  - **Precision & Momentum: Kinetic Combat** (Nexus Mods #61183)
+  - **Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub** (Nexus Mods #61426)
+- **Community Foundations & Mods:**
+  - Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation, **Morrowind Rebirth** by trancemaster_1988, **Tamriel Rebuilt**, **Project Tamriel**, **Slim Enemy Bars** by fasmods, **Daedra Use Bound Equipment**, **Arrow Stick**, and the OpenMW Lua modding community.
 
 ## Support & Custom Modifications
 
