@@ -9,7 +9,7 @@
 1. **The Elder Scrolls III: Morrowind (GOTY Edition)**
    - Steam or GOG English installation (clean, unmodified install).
    - **Important:** Before opening Wabbajack, click **Play** in Steam/GOG to open the Morrowind Launcher, click **Options**, close it, and exit. This generates `Morrowind.ini` and sets the Windows Registry path so Wabbajack does not report a missing `Morrowind.ini` error.
-2. **OpenMW 0.51.0 (or newer 0.50.x release)**
+2. **OpenMW 0.51.0 (or newer)**
    - Download and install **OpenMW 0.51.0**.
    - Run the OpenMW Wizard once and point it to your clean Morrowind `Data Files` folder.
 3. **Wabbajack**
@@ -48,6 +48,12 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 ---
 
 ## Changelog
+
+### v1.6
+- Moved target engine to OpenMW 0.51.0+ and updated Precision & Momentum to 3.0.0.
+- Fixed Graphic Herbalism override order above Morrowind Rebirth.
+- Added Slim Enemy Bars, Daedra Use Bound Equipment, and Arrow Stick.
+- Removed Morrowind.ini preflight check for GOG installs.
 
 ### v1.5
 - Removed obsolete `TR_OldEbonheart_COC_Fix` archive from the modlist manifest to resolve missing Nexus Mods file errors during Wabbajack installation.
