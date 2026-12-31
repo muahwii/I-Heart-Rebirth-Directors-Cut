@@ -26,19 +26,12 @@
 4. Click **Install** and wait for Wabbajack to finish downloading and extracting all archives.
 
 ### Step 2: Sync Configs & Launch OpenMW
-Once Wabbajack shows **Installation Complete**, open your chosen installation folder and use **either** method below:
+Once Wabbajack finishes installing, open your install folder and use either method below:
 
-* **Option A - One-Click Sync & Launch (Recommended):**
-  1. Double-click **`Install_to_OpenMW.bat`** (or **`Launch_OpenMW.bat`**) inside your installation folder.
-  2. The script automatically detects your install folder, your Morrowind `Data Files` path, and your OpenMW 0.51.0 installation, remaps all `data=` paths in `openmw.cfg`, copies `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and launches OpenMW directly.
-  3. On future sessions, you can launch **`openmw.exe`** directly from your OpenMW folder or desktop shortcut.
-
-* **Option B - Launch from Mod Organizer 2:**
-  1. Open **`ModOrganizer.exe`** inside your installation folder.
-  2. Ensure **OpenMW** is selected in the top-right executable dropdown and click **Run** (this triggers `Launch_OpenMW.bat` to keep your load order synced and launch OpenMW cleanly without USVFS overhead).
+* **Option A - Direct Launch (Recommended):** Double-click **`Install_to_OpenMW.bat`** or **`Launch_OpenMW.bat`** to remap paths, sync `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and start OpenMW.
+* **Option B - Mod Organizer 2:** Run **`ModOrganizer.exe`**, select **OpenMW** in the top-right dropdown, and click **Run** (triggers `Launch_OpenMW.bat`).
 
 ---
-
 ## Recommended In-Game Settings & Notes
 
 - **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.51.0 boots in a few seconds with no startup hang.
@@ -81,7 +74,7 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 * **Official List Only:** Support is only provided for unmodified installations of **I Heart Rebirth - Director's Cut**.
 * **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
 * **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so Morrowind.ini exists before running Wabbajack or OpenMW.
-## ☕ Support My Work
+## ÃƒÂ¢Ã‹Å“Ã¢â‚¬Â¢ Support My Work
 
 All my mods and tools are completely free with no paywalls. If you'd like to support continued development, leaving a tip on Ko-fi is totally optional.
 
