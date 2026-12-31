@@ -74,7 +74,7 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 * **Official List Only:** Support is only provided for unmodified installations of **I Heart Rebirth - Director's Cut**.
 * **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
 * **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so Morrowind.ini exists before running Wabbajack or OpenMW.
-## ÃƒÂ¢Ã‹Å“Ã¢â‚¬Â¢ Support My Work
+## u{2615} Support My Work
 
 All my mods and tools are completely free with no paywalls. If you'd like to support continued development, leaving a tip on Ko-fi is totally optional.
 
