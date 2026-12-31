@@ -1,4 +1,4 @@
-﻿# I Heart Rebirth - Director's Cut (OpenMW 0.51.0)
+# I Heart Rebirth - Director's Cut (OpenMW 0.51.0)
 
 **I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist combining **I Heart Vanilla: Director's Cut** (Tamriel Rebuilt, Project Cyrodiil, Skyrim: Home of the Nords, and Vanilla+ visual/consistency fixes) with **Morrowind Rebirth**, **Precision & Momentum** combat, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, and **Dynamic Actors** on **OpenMW 0.51.0**.
 
@@ -48,6 +48,12 @@ Once Wabbajack shows **Installation Complete**, open your chosen installation fo
 ---
 
 ## Changelog
+
+### v1.8 (Wabbajack v0.1.8)
+- Restored Vanilla stats for weapons, armor, potions, tools, and magic over Morrowind Rebirth while keeping Rebirth's new items and world additions intact.
+- Updated the TR & Morrowind Rebirth Lua Patch Hub to v1.0.4, restoring two-way travel boats and caravaners between Vvardenfell and the mainland.
+- Added 3-cell distant land (`24576`), sky-blended exponential fog, `2048` real-time outdoor/indoor shadows, and normal/specular shader lighting to `settings.cfg`.
+- Updated `Install_to_OpenMW.bat` and `Launch_OpenMW.bat` to auto-detect OpenMW 0.51.0+ on any drive and resolved `meshes/x/ex_volcano.nif`.
 
 ### v1.6
 - Moved target engine to OpenMW 0.51.0+ and updated Precision & Momentum to 3.0.0.
