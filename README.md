@@ -21,16 +21,6 @@
 
 ---
 
-## Screenshots
-
-| Wolverine Hall (1K Normal & Specular Lighting) | Sadrith Mora (Telvanni Night Atmosphere) |
-| :---: | :---: |
-| ![Wolverine Hall](screenshots/) | ![Sadrith Mora](screenshots/) |
-| **Balmora (Morrowind Rebirth & Distant Fog)** | **Seyda Neen (Expanded Harbor & Mainland Ship)** |
-| ![Balmora](screenshots/) | ![Seyda Neen](screenshots/) |
-
----
-
 ## Disk Space & Hardware Recommendations
 
 | Requirement | Recommended Spec |
