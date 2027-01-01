@@ -42,11 +42,11 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 
 ---
 
-- **Reclaim Disk Space After Install:** Once Wabbajack finishes installing, you may safely delete your `downloads` folder (~9 GB) to save disk space while keeping the playable installation intact.
+- **Reclaim Disk Space After Install:** Once Wabbajack finishes installing, you may safely delete your `downloads` folder (~11 GB) to save disk space while keeping the playable installation intact.
 
 ## Changelog
 
-### v1.9 (Wabbajack v0.1.9)
+### v1.11 (Wabbajack v0.1.11)
 
 - Updated `IHeartRebirth_DeltaMerge` and the `TR_MR_OpenMW_Lua_Patch_Hub` compatibility patches to resolve conflicts between *Morrowind Rebirth*, *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
 - Added a pre-baked 428,469-tile `navmesh.db` cache covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*, wired automatically through `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 (`--user-data`) for stutter-free city and exterior traversal.
