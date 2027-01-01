@@ -37,8 +37,7 @@
 | **Visuals & Lighting** | *Morrowind Enhanced Textures*, *Tamriel_Data HD*, custom 1K normal/specular maps, *Morrowind Rebirth HD Textures & Normal Maps*, *Better Waterfalls 2.0.1*, and *Subtle Enchantment Sheen* |
 | **Audio & Immersion** | *AURA OpenMW 0.9.1* and *muahwii's Rebirth Signposts* |
 | **Combat & Gameplay** | *Precision & Momentum 3.0*, *ReAnimation v3*, *Impact Effects*, *Arrow Stick*, *QuickLoot*, *Dynamic Actors*, *Slim Enemy Bars*, and *Daedra Use Bound Equipment* |
-| **Custom Compatibility & Performance** | *TR & Morrowind Rebirth OpenMW Lua Patch Hub*, IHeartRebirth_DeltaMerge (delta-merged.omwaddon), and a pre-baked 428,469-tile 
-avmesh.db cache |
+| **Custom Compatibility & Performance** | *TR & Morrowind Rebirth OpenMW Lua Patch Hub*, `IHeartRebirth_DeltaMerge` (`delta-merged.omwaddon`), and a pre-baked 428,469-tile `navmesh.db` cache |
 
 ---
 
