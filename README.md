@@ -1,51 +1,48 @@
-# I Heart Rebirth - Director's Cut (OpenMW 0.51.0)
+# I Heart Rebirth - Director's Cut (OpenMW 0.51.0+)
 
-> **Full Step-by-Step Install, Update & Troubleshooting Guide:** [INSTRUCTIONS.md](INSTRUCTIONS.md)
+> **Full Step-by-Step Install, Update, and Troubleshooting Guide:** [INSTRUCTIONS.md](INSTRUCTIONS.md)
 
-**I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist combining **I Heart Vanilla: Director's Cut** (Tamriel Rebuilt, Project Cyrodiil, Skyrim: Home of the Nords, and Vanilla+ visual/consistency fixes) with **Morrowind Rebirth**, **Precision & Momentum** combat, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, and **Dynamic Actors** on **OpenMW 0.51.0**.
+**I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist for **OpenMW 0.51.0+** that unites **Morrowind Rebirth** with **Tamriel Rebuilt**, **Project Cyrodiil**, and **Skyrim: Home of the Nords**. Built on the **I Heart Vanilla: Director's Cut** foundation, it brings Vvardenfell and the mainland together into one cohesive world with responsive modern combat, smooth performance, and fast startup times.
+
+---
+
+## Core Vision & Key Features
+
+* **Unified World & Custom OpenMW Lua Compatibility:** Pairs *Morrowind Rebirth* with *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords* using custom OpenMW Lua compatibility patches and a merged conflict-resolution plugin so travel routes, quests, items, creatures, and world edits work together smoothly.
+* **Precision & Momentum 3.0 Combat:** Overhauls melee and ranged combat with kinetic hit detection, **ReAnimation v3**, **Impact Effects**, **Arrow Stick**, **QuickLoot**, and **Dynamic Actors**, while keeping classic Morrowind weapon, armor, potion, and magic balance intact.
+* **Pre-Baked Navmesh Cache (428,469 Tiles):** Includes a pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*—wired automatically through the launch scripts and Mod Organizer 2—so cities and exterior regions load without navmesh stutter.
+* **Custom 1K Normal & Specular Lighting:** Adds 1K tangent-space normal and specular maps across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD* for consistent surface lighting, balanced mid-range VRAM usage, and fast boot times inside pre-packed `.bsa` archives.
 
 ---
 
 ## Requirements
 
 1. **The Elder Scrolls III: Morrowind (GOTY Edition)**
-   - Steam or GOG English installation (clean, unmodified install).
-   - **Important:** Before opening Wabbajack, click **Play** in Steam/GOG to open the Morrowind Launcher, click **Options**, close it, and exit. This generates `Morrowind.ini` and sets the Windows Registry path so Wabbajack does not report a missing `Morrowind.ini` error.
+   - Clean, unmodified English installation on Steam or GOG.
+   - **Important:** Before opening Wabbajack, launch vanilla Morrowind once through Steam or GOG, click **Options**, close it, and exit. This generates `Morrowind.ini` and sets the Windows Registry path so Wabbajack detects your game folder.
 2. **OpenMW 0.51.0 (or newer)**
-   - Download and install **OpenMW 0.51.0**.
-   - Run the OpenMW Wizard once and point it to your clean Morrowind `Data Files` folder.
+   - Install **OpenMW 0.51.0+** and run the OpenMW Wizard once, pointing it to your clean Morrowind `Data Files` folder.
 3. **Wabbajack**
    - Latest Wabbajack client release.
 
 ---
 
-## Installation Instructions
+## Quick Start Installation
 
-### Step 1: Install via Wabbajack
-1. Open **Wabbajack** and either select **I Heart Rebirth - Director's Cut** from the gallery (with **Unofficial Lists** enabled) or click **Install from Disk** and select `I Heart Rebirth.wabbajack`.
-2. Choose an **Installation Location** outside of `Program Files` (for example, `C:\Modlists\I-Heart-Rebirth` or `D:\Modlists\I-Heart-Rebirth`).
-3. Choose a **Download Location** (can be shared with other Wabbajack lists).
-4. Click **Install** and wait for Wabbajack to finish downloading and extracting all archives.
+1. **Install via Wabbajack:** Open Wabbajack, enable **Unofficial Lists** in the gallery, and select **I Heart Rebirth - Director's Cut** (or choose **Install from Disk** with `I Heart Rebirth.wabbajack`). Pick an install path outside `Program Files` (such as `C:\Modlists\I-Heart-Rebirth`) and start the install.
+2. **Sync Configs & Launch:** Open your install folder and run **`Install_to_OpenMW.bat`** or **`Launch_OpenMW.bat`** to remap paths, sync your OpenMW config files, and start the game. You can also launch through **`ModOrganizer.exe`** using the **OpenMW** profile.
+3. **Optional Cleanup:** Once Wabbajack finishes installing, you can safely delete the `downloads` folder (~11 GB) to reclaim disk space.
 
-### Step 2: Sync Configs & Launch OpenMW
-Once Wabbajack finishes installing, open your install folder and use either method below:
-
-* **Option A - Direct Launch (Recommended):** Double-click **`Install_to_OpenMW.bat`** or **`Launch_OpenMW.bat`** to remap paths, sync `openmw.cfg` and `settings.cfg` into `Documents\My Games\OpenMW\`, and start OpenMW.
-* **Option B - Mod Organizer 2:** Run **`ModOrganizer.exe`**, select **OpenMW** in the top-right dropdown, and click **Run** (triggers `Launch_OpenMW.bat`).
-
----
-## Recommended In-Game Settings & Notes
-
-- **Pre-Baked Navmesh Cache (428,469 Tiles):** Includes a full pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt* automatically wired via `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 so cities and exterior regions load with zero runtime navmesh stutter.
-- **Custom 1K Normal & Specular Packs (`.bsa` Optimized):** Custom-built `1K` tangent-space normal (`_nh.dds`) and specular (`_spec.dds`) maps plus `Morrowind Rebirth` HD textures are pre-packed into `.bsa` archives for consistent surface lighting across Vvardenfell and the mainland, mid-range VRAM efficiency, and fast boot times. These custom packs are intentionally not uploaded to Nexus Mods out of respect for original asset permissions and non-commercial fair use (zero profit or monetization).
-- **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.51.0 boots in a few seconds with no startup hang.
-- **Lua Script Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility bridges.
-- **Do Not Re-Sort Plugins:** The load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
+For detailed setup steps, update instructions, and troubleshooting, see **[INSTRUCTIONS.md](INSTRUCTIONS.md)**.
 
 ---
 
-- **Reclaim Disk Space After Install:** Once Wabbajack finishes installing, you may safely delete your `downloads` folder (~11 GB) to save disk space while keeping the playable installation intact.
+## Important Gameplay Notes
 
+* **In-Game Mod Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum 3.0**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility patches.
+* **Keep the Load Order As-Is:** The plugin and `.omwscripts` load order (with `delta-merged.omwaddon` at the bottom) is pre-configured to keep *Morrowind Rebirth* and the mainland provinces compatible.
+
+---
 ## Changelog
 
 ### v0.2.0 (Wabbajack v0.2.0)
