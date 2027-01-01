@@ -41,12 +41,14 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 
 ---
 
+- **Reclaim Disk Space After Install:** Once Wabbajack finishes installing, you may safely delete your `downloads` folder (~9 GB) to save disk space while keeping the playable installation intact.
+
 ## Changelog
 
 ### v1.9 (Wabbajack v0.1.9)
 
 - Added a pre-baked 428,469-tile `navmesh.db` cache covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*, wired automatically through `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 (`--user-data`) for stutter-free city and exterior traversal.
-- Added 1K PBR normal and specular maps (`_nh.dds` / `_spec.dds`) across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD*, with object and terrain normal/specular lighting enabled in `settings.cfg`.
+- Added 1K normal and specular maps (`_nh.dds` / `_spec.dds`) across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD*, with object and terrain normal/specular lighting enabled in `settings.cfg`.
 - Tuned exterior cell preloading (`min = 16`, `max = 32`, `preload doors = false`), actor processing range (`4608`), and 2048 + terrain shadow bias (`polygon offset factor = 2.0`, `units = 4.0`) to eliminate curved-wall shadow acne while maintaining smooth mid-range frame pacing.
 
 ### v1.8 (Wabbajack v0.1.8)
@@ -88,3 +90,4 @@ All my mods and tools are completely free with no paywalls. If you'd like to sup
 Thank you for supporting independent modding.
 
 [Buy Me a Skooma](https://ko-fi.com/S6S41BUCJ8)
+
