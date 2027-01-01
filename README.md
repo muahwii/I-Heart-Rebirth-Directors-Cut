@@ -34,6 +34,7 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 ---
 ## Recommended In-Game Settings & Notes
 
+- **Pre-Baked Navmesh Cache (428,469 Tiles):** Includes a full pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*?automatically wired via `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 so cities and exterior regions load with zero runtime navmesh stutter.
 - **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.51.0 boots in a few seconds with no startup hang.
 - **Lua Script Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility bridges.
 - **Do Not Re-Sort Plugins:** The load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
@@ -41,6 +42,12 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 ---
 
 ## Changelog
+
+### v1.9 (Wabbajack v0.1.9)
+
+- Added a pre-baked 428,469-tile `navmesh.db` cache covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*, wired automatically through `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 (`--user-data`) for stutter-free city and exterior traversal.
+- Added 1K PBR normal and specular maps (`_nh.dds` / `_spec.dds`) across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD*, with object and terrain normal/specular lighting enabled in `settings.cfg`.
+- Tuned exterior cell preloading (`min = 16`, `max = 32`, `preload doors = false`), actor processing range (`4608`), and 2048 + terrain shadow bias (`polygon offset factor = 2.0`, `units = 4.0`) to eliminate curved-wall shadow acne while maintaining smooth mid-range frame pacing.
 
 ### v1.8 (Wabbajack v0.1.8)
 - Restored Vanilla stats for weapons, armor, potions, tools, and magic over Morrowind Rebirth while keeping Rebirth's new items and world additions intact.
@@ -74,7 +81,7 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 * **Official List Only:** Support is only provided for unmodified installations of **I Heart Rebirth - Director's Cut**.
 * **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
 * **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so Morrowind.ini exists before running Wabbajack or OpenMW.
-## u{2615} Support My Work
+## Support My Work
 
 All my mods and tools are completely free with no paywalls. If you'd like to support continued development, leaving a tip on Ko-fi is totally optional.
 
