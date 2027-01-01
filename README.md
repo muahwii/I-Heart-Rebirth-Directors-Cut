@@ -7,7 +7,7 @@
 > **Balance Philosophy, Active Development & Save Safety**
 >
 > * **Tamriel Rebuilt–Focused Vanilla Balance:** While *Morrowind Rebirth* overhauls towns, landscapes, and interiors across Vvardenfell, its stat and economy changes can clash with mainland balance. This list restores **vanilla stats** for weapons, armor, potions, tools, and magic while keeping *Morrowind Rebirth's* new items, locations, and world additions intact so Vvardenfell matches *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
-> * **Deep Compatibility Engineering:** Every major conflict between *Morrowind Rebirth* and the mainland projects has been resolved through custom OpenMW Lua compatibility patches and a dedicated conflict-resolution merge—including two-way boats and caravan travel between Vvardenfell and the mainland, ingredient and creature bridges, harvestable lights, Khajiit intro fixes, and Rebirth material mappings for impact effects and stuck arrows.
+> * **Deep Compatibility Engineering:** Major conflicts between *Morrowind Rebirth* and the mainland projects are resolved through custom OpenMW Lua compatibility patches and a dedicated conflict-resolution merge—connecting two-way boat and caravan travel between Vvardenfell and the mainland while bridging ingredients, creatures, and world edits so everything works together seamlessly.
 > * **Worked On Daily & Save-Safe Updates:** This modlist is actively maintained and updated every day with new compatibility fixes, visual polish, and refinements. Routine updates are **safe to apply mid-playthrough** on existing saves—only major landmass expansions from *Tamriel Rebuilt* or *Project Tamriel* will require a fresh save.
 
 ---
