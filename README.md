@@ -6,9 +6,9 @@
 
 > **Balance Philosophy, Active Development & Save Safety**
 >
-> * **Tamriel RebuiltÃ¢â‚¬â€œFocused Vanilla Balance:** While *Morrowind Rebirth* overhauls towns, landscapes, and interiors across Vvardenfell, its stat and economy changes can clash with mainland balance. This list restores **vanilla stats** for weapons, armor, potions, tools, and magic while keeping *Morrowind Rebirth's* new items, locations, and world additions intact so Vvardenfell matches *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
-> * **Deep Compatibility Engineering:** Major conflicts between *Morrowind Rebirth* and the mainland projects are resolved through custom OpenMW Lua compatibility patches and a dedicated conflict-resolution mergeÃ¢â‚¬â€connecting two-way boat and caravan travel between Vvardenfell and the mainland while bridging ingredients, creatures, and world edits so everything works together seamlessly.
-> * **Frequent & Save-Safe Updates:** This modlist is actively maintained and updated frequently with new compatibility fixes, visual polish, and refinements. Routine updates are **safe to apply mid-playthrough** on existing savesÃ¢â‚¬â€only major landmass expansions from *Tamriel Rebuilt* or *Project Tamriel* will require a fresh save.
+> * **Tamriel Rebuilt-Focused Vanilla Balance:** While *Morrowind Rebirth* overhauls towns, landscapes, and interiors across Vvardenfell, its stat and economy changes can clash with mainland balance. This list restores **vanilla stats** for weapons, armor, potions, tools, and magic while keeping *Morrowind Rebirth's* new items, locations, and world additions intact so Vvardenfell matches *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
+> * **Deep Compatibility Engineering:** Major conflicts between *Morrowind Rebirth* and the mainland projects are resolved through custom OpenMW Lua compatibility patches and a dedicated conflict-resolution merge - connecting two-way boat and caravan travel between Vvardenfell and the mainland while bridging ingredients, creatures, and world edits so everything works together seamlessly.
+> * **Frequent & Save-Safe Updates:** This modlist is actively maintained and updated frequently with new compatibility fixes, visual polish, and refinements. Routine updates are **safe to apply mid-playthrough** on existing saves - only major landmass expansions from *Tamriel Rebuilt* or *Project Tamriel* will require a fresh save.
 
 ---
 
@@ -16,7 +16,7 @@
 
 * **Unified World & Custom OpenMW Lua Compatibility:** Pairs *Morrowind Rebirth* with *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords* using custom OpenMW Lua compatibility patches and a merged conflict-resolution plugin so travel routes, quests, items, creatures, and world edits work together smoothly.
 * **Precision & Momentum 3.0 Combat:** Overhauls melee and ranged combat with kinetic hit detection, **ReAnimation v3**, **Impact Effects**, **Arrow Stick**, **QuickLoot**, and **Dynamic Actors**, while keeping classic Morrowind weapon, armor, potion, and magic balance intact.
-* **Pre-Baked Navmesh Cache (428,469 Tiles):** Includes a pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*Ã¢â‚¬â€wired automatically through the launch scripts and Mod Organizer 2Ã¢â‚¬â€so cities and exterior regions load without navmesh stutter.
+* **Pre-Baked Navmesh Cache (428,469 Tiles):** Includes a pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt - wired automatically through the launch scripts and Mod Organizer 2 - so cities and exterior regions load without navmesh stutter.
 * **Custom 1K Normal & Specular Lighting:** Adds 1K tangent-space normal and specular maps across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD* for consistent surface lighting, balanced mid-range VRAM usage, and fast boot times inside pre-packed `.bsa` archives.
 
 ---
@@ -58,7 +58,7 @@ For detailed setup steps, update instructions, and troubleshooting, see **[INSTR
 ### v1.11 (Wabbajack v0.1.11)
 
 - Updated `IHeartRebirth_DeltaMerge` and the `TR_MR_OpenMW_Lua_Patch_Hub` compatibility patches to resolve conflicts between *Morrowind Rebirth*, *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
-- Added a pre-baked 428,469-tile `navmesh.db` cache covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*, wired automatically through `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 (`--user-data`) for stutter-free city and exterior traversal.
+- Added a pre-baked 428,469-tile `navmesh.db` cache covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt - wired automatically through `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 (`--user-data`) for stutter-free city and exterior traversal.
 - Added 1K normal and specular maps (`_nh.dds` / `_spec.dds`) across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD*, with object and terrain normal/specular lighting enabled in `settings.cfg`.
 - Tuned exterior cell preloading (`min = 16`, `max = 32`, `preload doors = false`), actor processing range (`4608`), and 2048 + terrain shadow bias (`polygon offset factor = 2.0`, `units = 4.0`) to eliminate curved-wall shadow acne while maintaining smooth mid-range frame pacing.
 
