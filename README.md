@@ -50,10 +50,6 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 - Added **AURA OpenMW 0.9.1**, **Better Waterfalls 2.0.1**, **muahwii's Rebirth Signposts**, and **Morrowind Rebirth HD Textures & Normal Maps**.
 - Updated **TR & Morrowind Rebirth OpenMW Lua Patch Hub** with RebirthIngredientsTR_Patch, RebirthCreaturesTR_Patch, HarvestLights_Rebirth_Patch, KhajiitIntro_MorrowindRebirth_Patch, Impact Effects & Arrow Stick Rebirth material mappings, and Subtle Enchantment Sheen.
 - Optimized load order across all 66 plugins and .omwscripts, placed Expansion Delay.ESP below Morrowind Rebirth [Main].ESP, and cleaned Vvardenfell/Bloodmoon MIP overrides while preserving MorrowindInteriorsProject_TR.ESP.
-### v0.2.0 (Wabbajack v0.2.0)
-- Added **AURA OpenMW 0.9.1**, **Better Waterfalls 2.0.1**, **muahwii's Rebirth Signposts**, and **Morrowind Rebirth HD Textures & Normal Maps**.
-- Updated **TR & Morrowind Rebirth OpenMW Lua Patch Hub** with RebirthIngredientsTR_Patch, RebirthCreaturesTR_Patch, HarvestLights_Rebirth_Patch, KhajiitIntro_MorrowindRebirth_Patch, Impact Effects & Arrow Stick Rebirth material mappings, and Subtle Enchantment Sheen.
-- Optimized load order across all 66 plugins and .omwscripts, placed Expansion Delay.ESP below Morrowind Rebirth [Main].ESP, and cleaned Vvardenfell/Bloodmoon MIP overrides while preserving MorrowindInteriorsProject_TR.ESP.
 ### v1.11 (Wabbajack v0.1.11)
 
 - Updated `IHeartRebirth_DeltaMerge` and the `TR_MR_OpenMW_Lua_Patch_Hub` compatibility patches to resolve conflicts between *Morrowind Rebirth*, *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
