@@ -1,0 +1,38 @@
+name: Bug Report (Unmodified Install Only)
+description: Report a bug or compatibility issue in an unmodified installation of I Heart Rebirth - Director's Cut.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-Submission Checklist
+      description: Please confirm all items below before submitting. Issues on modified installs will be closed.
+      options:
+        - label: I have NOT added, removed, disabled, or re-sorted any mods or plugins.
+          required: true
+        - label: I am running OpenMW 0.51.0 or newer.
+          required: true
+        - label: I ran Install_to_OpenMW.bat after installing or updating.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Modlist & OpenMW Version
+      placeholder: "e.g., I Heart Rebirth v0.2.0 / OpenMW 0.51.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue, location, NPC, or item involved.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Travel to...
+        2. Interact with...
