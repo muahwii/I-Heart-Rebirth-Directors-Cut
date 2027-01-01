@@ -23,10 +23,10 @@
 
 ## Screenshots
 
-| Seyda Neen (Expanded Harbor & Mainland Ship) | Balmora (Morrowind Rebirth & Distant Fog) |
+| Seyda Neen | Balmora |
 | :---: | :---: |
 | ![Seyda Neen](screenshots/seyda_neen.jpg) | ![Balmora](screenshots/balmora.jpg) |
-| **Sadrith Mora (Telvanni Night Atmosphere)** | **Wolverine Hall (1K Normal & Specular Lighting)** |
+| **Sadrith Mora** | **Wolverine Hall** |
 | ![Sadrith Mora](screenshots/mora.jpg) | ![Wolverine Hall](screenshots/wolverine_hall.jpg) |
 
 ---
