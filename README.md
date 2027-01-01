@@ -21,6 +21,17 @@
 
 ---
 
+## Disk Space & Hardware Recommendations
+
+| Requirement | Recommended Spec |
+| :--- | :--- |
+| **Storage Type** | SSD strongly recommended for fast .bsa loading |
+| **Download Size** | ~11 GB (can be deleted after installation completes) |
+| **OpenMW Version** | OpenMW 0.51.0 or newer (64-bit Windows) |
+| **Graphics / VRAM** | Mid-range GPU with 4 GB+ VRAM (optimized 1K normal/specular maps) |
+
+---
+
 ## Requirements
 
 1. **The Elder Scrolls III: Morrowind (GOTY Edition)**
