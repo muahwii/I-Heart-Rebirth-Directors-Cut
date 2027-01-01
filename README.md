@@ -3,7 +3,7 @@
 > [!NOTE]
 > **Full Step-by-Step Install, Update, and Troubleshooting Guide:** [INSTRUCTIONS.md](INSTRUCTIONS.md)
 
-[Features](#core-vision--key-features) · [Screenshots](#screenshots) · [System Specs](#disk-space--hardware-recommendations) · [Quick Start](#quick-start-installation) · [Gameplay Notes](#important-gameplay-notes) · [Changelog](#changelog) · [Credits & Support](#credits--links)
+[Features](#core-vision--key-features) · [What's Included](#whats-included) · [Screenshots](#screenshots) · [System Specs](#disk-space--hardware-recommendations) · [Quick Start](#quick-start-installation) · [FAQ](#frequently-asked-questions-faq) · [Changelog](#changelog) · [Credits & Support](#credits--links)
 
 **I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist for **OpenMW 0.51.0+** that unites **Morrowind Rebirth** with **Tamriel Rebuilt**, **Project Cyrodiil**, and **Skyrim: Home of the Nords**. Built on the **I Heart Vanilla: Director's Cut** foundation, it brings Vvardenfell and the mainland together into one cohesive world with responsive mode
  combat, smooth performance, and fast startup times.
@@ -26,6 +26,19 @@
 | **Precision & Momentum 3.0 Combat** | Overhauls melee and ranged combat with kinetic hit detection, **ReAnimation v3**, **Impact Effects**, **Arrow Stick**, **QuickLoot**, and **Dynamic Actors**, while keeping classic Morrowind weapon, armor, potion, and magic balance intact. |
 | **Pre-Baked Navmesh Cache (428,469 Tiles)** | Includes a pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*—wired automatically through the launch scripts and Mod Organizer 2—so cities and exterior regions load without navmesh stutter. |
 | **Custom 1K Normal & Specular Lighting** | Adds 1K tangent-space normal and specular maps across *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Tamriel_Data HD* for consistent surface lighting, balanced mid-range VRAM usage, and fast boot times inside pre-packed `.bsa` archives. |
+
+---
+
+## What's Included
+
+| Category | Highlights |
+| :--- | :--- |
+| **Landmasses & World Overhauls** | *Morrowind Rebirth*, *Tamriel Rebuilt*, *Project Cyrodiil*, *Skyrim: Home of the Nords*, and *Expansion Delay* |
+| **Visuals & Lighting** | *Morrowind Enhanced Textures*, *Tamriel_Data HD*, custom 1K normal/specular maps, *Morrowind Rebirth HD Textures & Normal Maps*, *Better Waterfalls 2.0.1*, and *Subtle Enchantment Sheen* |
+| **Audio & Immersion** | *AURA OpenMW 0.9.1* and *muahwii's Rebirth Signposts* |
+| **Combat & Gameplay** | *Precision & Momentum 3.0*, *ReAnimation v3*, *Impact Effects*, *Arrow Stick*, *QuickLoot*, *Dynamic Actors*, *Slim Enemy Bars*, and *Daedra Use Bound Equipment* |
+| **Custom Compatibility & Performance** | *TR & Morrowind Rebirth OpenMW Lua Patch Hub*, IHeartRebirth_DeltaMerge (delta-merged.omwaddon), and a pre-baked 428,469-tile 
+avmesh.db cache |
 
 ---
 
@@ -76,6 +89,34 @@
 
 * **In-Game Mod Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum 3.0**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility patches.
 * **Keep the Load Order As-Is:** The plugin and `.omwscripts` load order (with `delta-merged.omwaddon` at the bottom) is pre-configured to keep *Morrowind Rebirth* and the mainland provinces compatible.
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+<details>
+<summary><strong>Does this modlist use OpenMW or MGE XE / MWSE?</strong></summary>
+
+This modlist runs natively on **OpenMW 0.51.0+** (64-bit Windows) and does not use MGE XE or MWSE. Real-time shadows, normal/specular lighting, distant land, and Lua gameplay mods are pre-configured out of the box.
+</details>
+
+<details>
+<summary><strong>Does Morrowind Rebirth nerf magic, alchemy, or merchant gold?</strong></summary>
+
+No. While *Morrowind Rebirth* overhauls towns, landscapes, and interiors across Vvardenfell, this list restores **vanilla stats** for weapons, armor, potions, tools, and magic so Vvardenfell progression matches *Tamriel Rebuilt*, *Project Cyrodiil*, and *Skyrim: Home of the Nords*.
+</details>
+
+<details>
+<summary><strong>Do I need Nexus Mods Premium to install with Wabbajack?</strong></summary>
+
+Nexus Premium enables automatic hands-free downloads in Wabbajack, but free Nexus accounts still work—Wabbajack will prompt you to click download on each archive until the ~11 GB download finishes.
+</details>
+
+<details>
+<summary><strong>Can I update mid-playthrough without starting a new character?</strong></summary>
+
+Yes for routine updates. Routine modlist updates are save-safe on existing characters—only major landmass expansions from *Tamriel Rebuilt* or *Project Tamriel* require a fresh save. See **[INSTRUCTIONS.md](INSTRUCTIONS.md)** for step-by-step update instructions.
+</details>
 
 ---
 
@@ -141,6 +182,7 @@
 * **Official List Only:** Support is only provided for unmodified installations of **I Heart Rebirth - Director's Cut**.
 * **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
 * **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so `Morrowind.ini` exists before running Wabbajack or OpenMW.
+* **Reporting Bugs:** On an unmodified install, submit logs and reproduction steps using the [GitHub Bug Report Form](https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/issues/new/choose).
 
 ---
 
