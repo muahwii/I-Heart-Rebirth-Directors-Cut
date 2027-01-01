@@ -127,21 +127,27 @@
 * **I Heart Rebirth - Director's Cut:** https://www.nexusmods.com/morrowind/mods/61429
 * **Precision & Momentum: Kinetic Combat:** https://www.nexusmods.com/morrowind/mods/61183
 * **Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub:** https://www.nexusmods.com/morrowind/mods/61426
-* **muahwii's Rebirth Signposts (Rebirth and Tamriel Data):** https://nexusmods.com
+* **muahwii's Rebirth Signposts (Rebirth and Tamriel Data):** https://www.nexusmods.com/morrowind/mods/61506
 
 ### Community Foundations & Featured Mods
 
 * **Slim Enemy Bars by fasmods:** https://www.nexusmods.com/morrowind/mods/61122
-• Built upon the Modding-OpenMW I Heart Vanilla: Director's Cut foundation, Morrowind Rebirth by trancemaster_1988, Tamriel Rebuilt, Project Tamriel, Daedra Use Bound Equipment, Arrow Stick, and the OpenMW Lua modding community.
+* Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation, **Morrowind Rebirth** by `trancemaster_1988`, **Tamriel Rebuilt**, **Project Tamriel**, **Daedra Use Bound Equipment**, **Arrow Stick**, and the OpenMW Lua modding community.
 
-Support & Custom Modifications
+---
 
-• Official List Only: Support is only provided for unmodified installations of I Heart Rebirth - Director's Cut.
-• No Support for Added/Removed Mods: Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
-• Before Asking for Help: Make sure you launched vanilla Morrowind once via Steam/GOG so Morrowind.ini exists before running Wabbajack or OpenMW.
+## Support & Custom Modifications
 
-Support My Work
+* **Official List Only:** Support is only provided for unmodified installations of **I Heart Rebirth - Director's Cut**.
+* **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
+* **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so `Morrowind.ini` exists before running Wabbajack or OpenMW.
+
+---
+
+## Support My Work
 
 All my mods and tools are completely free with no paywalls. If you'd like to support continued development, leaving a tip on Ko-fi is totally optional.
+
 Thank you for supporting independent modding.
-Buy Me a Skooma
+
+[Buy Me a Skooma](https://ko-fi.com/S6S41BUCJ8)
