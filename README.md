@@ -58,8 +58,8 @@
 | Component | Recommended Spec |
 | :--- | :--- |
 | **Storage Type** | SSD strongly recommended for fast `.bsa` loading |
-| **Download Size** | ~17 GB (can be deleted after installation completes) |
-| **Installed Size** | ~30 GB (~47 GB total peak space needed before deleting downloads) |
+| **Peak Install Space** | ~30 GB total during installation (before deleting downloads) |
+| **Final Installed Size** | ~17 GB after deleting the downloads folder |
 | **OpenMW Version** | OpenMW 0.51.0 or newer (64-bit Windows) |
 | **Graphics / VRAM** | Mid-range GPU with 4 GB+ VRAM (optimized 1K normal/specular maps) |
 
@@ -81,7 +81,7 @@
 
 1. **Install via Wabbajack:** Open Wabbajack, enable **Unofficial Lists** in the gallery, and select **I Heart Rebirth - Director's Cut** (or choose **Install from Disk** with `I Heart Rebirth.wabbajack`). Pick an install path outside `Program Files` (such as `C:\Modlists\I-Heart-Rebirth`) and start the install.
 2. **Sync Configs & Launch:** Open your install folder and run **`Install_to_OpenMW.bat`** or **`Launch_OpenMW.bat`** to remap paths, sync your OpenMW config files, and start the game. You can also launch through **`ModOrganizer.exe`** using the **OpenMW** profile.
-3. **Optional Cleanup:** Once Wabbajack finishes installing, you can safely delete the `downloads` folder (~17 GB) to reclaim disk space, leaving a ~30 GB final install.
+3. **Optional Cleanup:** Once Wabbajack finishes installing (~30 GB peak space), you can safely delete the `downloads` folder to reclaim disk space, leaving a ~17 GB final install.
 
 > For detailed setup steps, update instructions, and troubleshooting, see **[INSTRUCTIONS.md](INSTRUCTIONS.md)**.
 
@@ -111,7 +111,7 @@ While *Morrowind Rebirth* overhauls towns, landscapes, and interiors across Vvar
 <details>
 <summary><strong>Do I need Nexus Mods Premium to install with Wabbajack?</strong></summary>
 
-Nexus Premium enables automatic hands-free downloads in Wabbajack, but free Nexus accounts still work—Wabbajack will prompt you to click download on each archive until the ~17 GB download finishes (~47 GB peak space during install, ~30 GB after deleting downloads).
+Nexus Premium enables automatic hands-free downloads in Wabbajack, but free Nexus accounts still work—Wabbajack will prompt you to click download on each archive until the download finishes (~30 GB peak space during install, ~17 GB after deleting downloads).
 </details>
 
 <details>
