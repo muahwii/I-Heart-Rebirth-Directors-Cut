@@ -1,5 +1,7 @@
 # I Heart Rebirth - Director's Cut (OpenMW 0.51.0)
 
+> **Full Step-by-Step Install, Update & Troubleshooting Guide:** [INSTRUCTIONS.md](INSTRUCTIONS.md)
+
 **I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist combining **I Heart Vanilla: Director's Cut** (Tamriel Rebuilt, Project Cyrodiil, Skyrim: Home of the Nords, and Vanilla+ visual/consistency fixes) with **Morrowind Rebirth**, **Precision & Momentum** combat, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, and **Dynamic Actors** on **OpenMW 0.51.0**.
 
 ---
