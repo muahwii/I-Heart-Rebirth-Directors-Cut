@@ -8,7 +8,7 @@ This guide covers everything needed to install **I Heart Rebirth - Director's Cu
 
 ## 1. Prerequisites (Do These First)
 
-1. **The Elder Scrolls III: Morrowind (GOTY Edition — English)**
+1. **The Elder Scrolls III: Morrowind (GOTY Edition - English)**
    - Install a clean, unmodified copy via **Steam** or **GOG**.
    - **Required Step:** Launch vanilla Morrowind once through Steam or GOG, click **Options** on the launcher, close the options window, and exit. This creates `Morrowind.ini` and registers your game path in Windows so Wabbajack does not fail with a missing game error.
 2. **OpenMW 0.51.0 (or newer)**
@@ -69,3 +69,13 @@ Because this modlist is updated frequently with compatibility fixes and polish, 
 * **Missing textures, meshes, or vanilla assets in-game:** Re-run **`Install_to_OpenMW.bat`** so your `openmw.cfg` paths update to your current install folder.
 * **Stuttering when entering cities or new exterior regions:** Confirm `navmesh.db` was copied into `Documents\My Games\OpenMW\` by running **`Install_to_OpenMW.bat`** rather than launching `openmw.exe` directly without syncing first.
 * **Lua scripts missing from the F2 menu:** Verify you are running **OpenMW 0.51.0 or newer** (older versions such as 0.48 or 0.49 do not support all `.omwscripts` features used in this list).
+
+---
+
+## 7. Post-Install Verification Checklist
+
+Before starting a full playthrough, run these three quick checks to confirm everything synced properly:
+
+1. **Plugin Count:** Open the OpenMW Launcher and confirm **66 plugins / .omwscripts** are enabled with delta-merged.omwaddon at the bottom.
+2. **In-Game Lua Scripts:** Start a new game or load a save, press **F2** -> **Options** -> **Scripts**, and confirm **Precision & Momentum 3.0** and the **TR & Morrowind Rebirth** patches appear in the list.
+3. **Mainland Travel:** Speak to a shipmaster or caravaner in Seyda Neen or Vivec to verify travel routes between Vvardenfell and *Tamriel Rebuilt* appear in their destination list.
