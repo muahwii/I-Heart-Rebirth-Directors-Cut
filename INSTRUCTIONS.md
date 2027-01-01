@@ -57,7 +57,7 @@ Because this modlist is updated frequently with compatibility fixes and polish, 
 
 ## 5. In-Game Settings & Support Rules
 
-* **Customizing Lua Mods:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to adjust settings for **Precision & Momentum 3.0**, **AURA**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility patches.
+* **Customizing Lua Mods:** **Options** -> **Scripts** on the main menu or in-game to adjust settings for **Precision & Momentum 3.0**, **AURA**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility patches.
 * **Do Not Re-Sort Plugins:** Leave the plugin and `.omwscripts` load order exactly as configured (with `delta-merged.omwaddon` at the bottom). Changing the order will break compatibility between *Morrowind Rebirth* and the mainland provinces.
 * **Unmodified Support Only:** Support is provided strictly for unmodified installations. Adding, removing, or disabling mods voids support.
 
