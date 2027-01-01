@@ -185,6 +185,7 @@ Yes for routine updates. Routine modlist updates are save-safe on existing chara
 * **No Support for Added/Removed Mods:** Adding, removing, disabling, or altering any mods, plugins, or load order entries voids support. If you modify the list, you are on your own for troubleshooting.
 * **Before Asking for Help:** Make sure you launched vanilla Morrowind once via Steam/GOG so `Morrowind.ini` exists before running Wabbajack or OpenMW.
 * **Reporting Bugs:** On an unmodified install, submit logs and reproduction steps using the [GitHub Bug Report Form](https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/issues/new/choose).
+* **Community & Updates Discord:** Join the [I Heart Rebirth - Director's Cut Discord](https://discord.gg/zYDrFSxGM) for release announcements, mod suggestions, and install help.
 
 ---
 
