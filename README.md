@@ -35,6 +35,7 @@ Once Wabbajack finishes installing, open your install folder and use either meth
 ## Recommended In-Game Settings & Notes
 
 - **Pre-Baked Navmesh Cache (428,469 Tiles):** Includes a full pre-generated `navmesh.db` covering Vvardenfell, *Morrowind Rebirth*, and *Tamriel Rebuilt*?automatically wired via `Install_to_OpenMW.bat`, `Launch_OpenMW.bat`, and Mod Organizer 2 so cities and exterior regions load with zero runtime navmesh stutter.
+- **Custom 1K Normal & Specular Packs (`.bsa` Optimized):** Custom-built `1K` tangent-space normal (`_nh.dds`) and specular (`_spec.dds`) maps plus `Morrowind Rebirth` HD textures are pre-packed into `.bsa` archives for consistent surface lighting across Vvardenfell and the mainland, mid-range VRAM efficiency, and fast boot times.
 - **Fast Startup:** All major texture and mesh overhauls (*TamrielDataHD*, *Morrowind Rebirth*, *Morrowind Enhanced Textures*, and *Morrowind Optimization Patch*) are pre-packed into `.bsa` archives so OpenMW 0.51.0 boots in a few seconds with no startup hang.
 - **Lua Script Settings:** Press **F2** -> **Options** -> **Scripts** on the main menu or in-game to customize **Precision & Momentum**, **ReAnimation v3**, **QuickLoot**, **Impact Effects**, **Dynamic Actors**, and the **Tamriel Rebuilt & Morrowind Rebirth** compatibility bridges.
 - **Do Not Re-Sort Plugins:** The load order (with `delta-merged.omwaddon` at the bottom) is pre-configured for compatibility between *Morrowind Rebirth* and *Tamriel Rebuilt*.
