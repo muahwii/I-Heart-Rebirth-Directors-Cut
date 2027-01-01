@@ -78,7 +78,6 @@ Once Wabbajack finishes installing, open your install folder and use either meth
   - **Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub:** https://www.nexusmods.com/morrowind/mods/61426
 - **Community Foundations & Featured Mods:**
   - **Slim Enemy Bars by fasmods:** https://www.nexusmods.com/morrowind/mods/61122
-  - **Fair Use & Hosting Policy:** All custom texture, normal, and specular map packs are intentionally not uploaded to Nexus Mods out of respect for original author permissions and non-commercial fair use, they are distributed free of charge with zero profit or monetization solely for automated Wabbajack installation.
   - Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation, **Morrowind Rebirth** by trancemaster_1988, **Tamriel Rebuilt**, **Project Tamriel**, **Daedra Use Bound Equipment**, **Arrow Stick**, and the OpenMW Lua modding community.
 
 ## Support & Custom Modifications
