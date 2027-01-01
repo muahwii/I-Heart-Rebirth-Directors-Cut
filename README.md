@@ -21,16 +21,6 @@
 
 ---
 
-## Screenshots
-
-| Wolverine Hall (1K Normal & Specular Lighting) | Sadrith Mora (Telvanni Night Atmosphere) |
-| :---: | :---: |
-| ![Wolverine Hall](screenshots/) | ![Sadrith Mora](screenshots/) |
-| **Balmora (Morrowind Rebirth & Distant Fog)** | **Seyda Neen (Expanded Harbor & Mainland Ship)** |
-| ![Balmora](screenshots/) | ![Seyda Neen](screenshots/) |
-
----
-
 ## Disk Space & Hardware Recommendations
 
 | Requirement | Recommended Spec |
@@ -106,7 +96,7 @@ For detailed setup steps, update instructions, and troubleshooting, see **[INSTR
   - **I Heart Rebirth - Director's Cut:** https://www.nexusmods.com/morrowind/mods/61429
   - **Precision & Momentum: Kinetic Combat:** https://www.nexusmods.com/morrowind/mods/61183
   - **Tamriel Rebuilt And Morrowind Rebirth - OpenMW Lua Patch Hub:** https://www.nexusmods.com/morrowind/mods/61426
-  - **muahwii's Rebirth Signposts (Rebirth and Tamriel Data):** https://https://nexusmods.com61506
+  - **muahwii's Rebirth Signposts (Rebirth and Tamriel Data):** https://nexusmods.com
 - **Community Foundations & Featured Mods:**
   - **Slim Enemy Bars by fasmods:** https://www.nexusmods.com/morrowind/mods/61122
   - Built upon the **Modding-OpenMW** *I Heart Vanilla: Director's Cut* foundation, **Morrowind Rebirth** by trancemaster_1988, **Tamriel Rebuilt**, **Project Tamriel**, **Daedra Use Bound Equipment**, **Arrow Stick**, and the OpenMW Lua modding community.
