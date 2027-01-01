@@ -39,6 +39,8 @@
 | **Combat & Gameplay** | *Precision & Momentum 3.0*, *ReAnimation v3*, *Impact Effects*, *Arrow Stick*, *QuickLoot*, *Dynamic Actors*, *Slim Enemy Bars*, and *Daedra Use Bound Equipment* |
 | **Custom Compatibility & Performance** | *TR & Morrowind Rebirth OpenMW Lua Patch Hub*, `IHeartRebirth_DeltaMerge` (`delta-merged.omwaddon`), and a pre-baked 428,469-tile `navmesh.db` cache |
 
+> Browse the complete mod and plugin load order in **[MODLIST.md](MODLIST.md)**.
+
 ---
 
 ## Screenshots
