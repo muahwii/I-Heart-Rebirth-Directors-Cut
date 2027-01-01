@@ -3,7 +3,7 @@
 > [!NOTE]
 > **Full Step-by-Step Install, Update, and Troubleshooting Guide:** [INSTRUCTIONS.md](INSTRUCTIONS.md)
 
-[Features](#core-vision--key-features) · [What's Included](#whats-included) · [Screenshots](#screenshots) · [System Specs](#disk-space--hardware-recommendations) · [Quick Start](#quick-start-installation) · [FAQ](#frequently-asked-questions-faq) · [Changelog](#changelog) · [Credits & Support](#credits--links)
+[Features](#core-vision--key-features) · [What's Included](#whats-included) · [Screenshots](#screenshots) · [System Specs](#disk-space--hardware-recommendations) · [Quick Start](#quick-start-installation) · [FAQ](#frequently-asked-questions-faq) · [Changelog](#changelog) · [Credits & Support](#credits--links) · [Discord](https://discord.gg/zYDrFSxGM)
 
 **I Heart Rebirth - Director's Cut** is an automated Wabbajack modlist for **OpenMW 0.51.0+** that unites **Morrowind Rebirth** with **Tamriel Rebuilt**, **Project Cyrodiil**, and **Skyrim: Home of the Nords**. Built on the **I Heart Vanilla: Director's Cut** foundation, it brings Vvardenfell and the mainland together into one cohesive world with responsive mode
  combat, smooth performance, and fast startup times.
